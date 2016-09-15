@@ -23,8 +23,9 @@ Likewise, Battleships sticks true to its nature, normally having military aesthe
 ---
 # User Interface #
 
----
-# Gameplay #
+The user interface for the battleship game consists of two 10x10 board where player(s) can position their ships. The UI also includes 5 ships for player to choose. The amount of health each ship is displayed and the damage each ship take is shown as well. Confirmed hits on ship will change the color of the block that was hit. Everytime a ship is destroyed, the top right corner will show an announcer stating which ship was just sunked. 
+
+# Gameplay # 
 
 ---
 # Assets #
