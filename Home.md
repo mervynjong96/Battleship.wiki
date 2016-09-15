@@ -1,6 +1,6 @@
 # Team & Title Details #
 
----
+---![](wiki/swinburnewallpaper)
 # Overview of the Gameplay #
 
 ---
