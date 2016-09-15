@@ -1,7 +1,18 @@
-# Team and Title Details #
+# Team & Title Details #
 
 ---
 # Overview of the Gameplay #
 
 ---
-![](Lighthouse.jpeg)
+# Game Screens & Flow #
+
+---
+# User Interface #
+
+---
+# Gameplay #
+
+---
+# Assets #
+
+---
