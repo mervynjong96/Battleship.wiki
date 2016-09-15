@@ -9,8 +9,13 @@ Our little team consists of 4 members:
 Our team is preparing a simple documentation or wiki for a widely known board game titled, Battleships.
 
 # Overview of the Gameplay #
-
 ---
+Battleship is a game about strategy. It revolves around two players, taking turns to choose a location to nuke. If a ship is occupying that particular location, the nuke will damage its engine. Think of the engine as the ships' health. When a ship takes enough hits, it will spontaneously combust, thus, sending into oblivion, never to sail again. The game continues until one of the players runs out of ships.
+
+Battleships is mostly played on physical realm, such as South Korea versus North Korea. But not all of us are well versed in piloting battleships so, the game is commonly translated into a board game. There are also PCs, consoles and mobile variants of the game as well! We hope to release Battleship to the VR Headsets because it is lacking in quality games such as Battleship. Nothing feels amazing than firing a torpedo right up another player's oil tanks!
+
+Likewise, Battleships sticks true to its nature, normally having military aesthetics. The styles could be either in 2D or 3D depending on how the game is played out. Sound wise, common bombing and explosion effects are mostly seen and heard. This is why Battleships gives players that nostalgic feeling of World War 1 or 2 whenever they go off.
+
 # Game Screens & Flow #
 
 ---
