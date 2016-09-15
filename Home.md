@@ -4,3 +4,4 @@
 # Overview of the Gameplay #
 
 ---
+![](Lighthouse.jpeg)
