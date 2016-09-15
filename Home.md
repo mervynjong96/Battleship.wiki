@@ -23,10 +23,14 @@ Likewise, Battleships sticks true to its nature, normally having military aesthe
 ---
 # User Interface #
 
----
-# Gameplay #
+The user interface for the battleship game consists of two 10x10 board where player(s) can position their ships. The UI also includes 5 ships for player to choose. The amount of health each ship is displayed and the damage each ship take is shown as well. Confirmed hits on ship will change the color of the block that was hit. Everytime a ship is destroyed, the top right corner will show an announcer stating which ship was just sunked. 
 
+# Gameplay # 
 ---
+Battleship game only require 2 players. Before the game starts, there is preparation stage whereby the players are required to put their own battleships in the map. In addition, players cannot see each other's planning on assigning places to their battleships on the map. However each battleships are different in its size in which that some battleships consume 4 units space and some take 3 or less units space.
+
+Game starts when both player are ready. In addition, players can only view their own battleships on the map. During gameplay session, only one player can take control of the game, the other one can only be spectator to view the latest gameplay result made by other player. The battlefield control will be passed to back to the player when another player failed to keep track on destroying the player's battleships. However, the player can still have the control at later turn when the player destroy on the another player's battleship successfully.
+
 # Assets #
 
 ---
