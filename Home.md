@@ -25,7 +25,7 @@ Likewise, Battleships sticks true to its nature, normally having military aesthe
 
 The user interface for the battleship game consists of two 10x10 board where player(s) can position their ships. The UI also includes 5 ships for player to choose. The amount of health each ship is displayed and the damage each ship take is shown as well. Confirmed hits on ship will change the color of the block that was hit. Everytime a ship is destroyed, the top right corner will show an announcer stating which ship was just sunked. 
 
-# Gameplay # 
+# Gameplay #
 ---
 Battleship game only require 2 players. Before the game starts, there is preparation stage whereby the players are required to put their own battleships in the map. In addition, players cannot see each other's planning on assigning places to their battleships on the map. However each battleships are different in its size in which that some battleships consume 4 units space and some take 3 or less units space.
 
