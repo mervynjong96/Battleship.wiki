@@ -29,9 +29,9 @@ The user interface for the battleship game consists of two 10x10 board where pla
 ---
 Battleship game only require 2 players. Before the game starts, there is preparation stage whereby the players are required to put their own battleships in the map. In addition, players cannot see each other's planning on assigning places to their battleships on the map. However each battleships are different in its size in which that some battleships consume 4 units space and some take 3 or less units space.
 
-Game starts when both player are ready. In addition, players can only view their own battleships on the map during gameplay session. Along the gameplay session, only one player can take control of the game, the other one can only be spectator to view the latest gameplay result made by other player. The battlefield control will be passed back to the player when another player failed to keep track on destroying the player's battleships. However, the player can still have the control at later turn when the player destroy on the another player's battleship successfully. 
+Game starts when both player are ready. In addition, players can only view their own battleships on the map during gameplay session. Along the gameplay session, only one player can take control of the game, the other one can only be spectator to view the latest gameplay result made by other player. The battlefield control will be passed back to the player when another player failed to keep track on destroying the player's battleships. However, the player can still have the control at later turn when the player successfully locate another player battleship, which is, destroyed an unit space of one of the battleship until the player failed to locate the battleship unit. Moreover, the unit space on a player's map cannot be shoot again by another player once it was shoot.
 
-(still editing...)
+Game ends when one of the player was first lost all of his/her battleships that had been destroyed by another player.
 
 # Assets #
 
