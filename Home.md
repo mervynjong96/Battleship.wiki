@@ -27,7 +27,7 @@ The figure above shows that how player(s) is interacts with the system. Once the
 
 ![](wiki/Gameplay.png)
 
-Figure above shows a simple Battleship program. It is a simple Battleship user interface but it has the same concept as the actual Battleship game. 
+Figure above shows a simple Battleship program. Although it is a simple Battleship user interface, but it has the same rules and concept as the actual one. Other than that, the figure shows that the player is playing against a computer which is an AI which is one of the game mode included.
 
 # User Interface #
 
