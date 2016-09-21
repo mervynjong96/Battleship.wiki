@@ -21,6 +21,14 @@ Likewise, Battleships sticks true to its nature, normally having military aesthe
 # Game Screens & Flow #
 
 ---
+![](wiki/Gamescreen.png)
+
+The figure above shows that how player(s) is interacts with the system. Once the program is started, the player(s) is requested to enter his/her name. After the entering of the name, the player is in the Main Menu where player(s) has to choose their option. In the Main menu, the player(s) is able to access to the High Score, read How to Play the Game in the Help page or understand what is this game about and who developed this game in the About section. There will be 2 play style or game mode available for the player(s) to select. For example, player can choose to either play against your friend or a random player or against an artificial intelligence (AI). Although the game is started, player(s) is still allowed to quit anytime through the quit button'. After the game ends, player(s) will transfer immediately to the High Score section which is accessible in the Main Menu. The score of the player(s) is recorded in the High Score section ONLY if the game is finished. To end the program or to quit the game, player(s) has to press the quit button which is the 'q' on the keyboard.
+
+![](wiki/Gameplay.png)
+
+Figure above shows a simple Battleship program. It is a simple Battleship user interface but it has the same concept as the actual Battleship game. 
+
 # User Interface #
 
 The user interface for the battleship game consists of two 10x10 board where player(s) can position their ships. The UI also includes 5 ships for player to choose. The amount of health each ship is displayed and the damage each ship take is shown as well. Confirmed hits on ship will change the color of the block that was hit. Everytime a ship is destroyed, the top right corner will show an announcer stating which ship was just sunked. 
