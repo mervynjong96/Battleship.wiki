@@ -34,5 +34,7 @@ Game starts when both player are ready. In addition, players can only view their
 Game ends when one of the player was first lost all of his/her battleships that had been destroyed by another player.
 
 # Assets #
-
 ---
+The game may include the following assets:
+* Sound effect when hitting battlship during gameplay
+* Background image for the game
