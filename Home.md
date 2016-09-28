@@ -124,38 +124,39 @@ The game may include the following assets:
 
 # Files (code or resources) which is not being used or not needed #
 ---
-•	Select Case button
-•	            Case SETUP_MENU_EASY_BUTTON
-•	                SetDifficulty(AIOption.Hard)
-•	            Case SETUP_MENU_MEDIUM_BUTTON
-•	                SetDifficulty(AIOption.Hard)
-•	            Case SETUP_MENU_HARD_BUTTON
-•	                SetDifficulty(AIOption.Hard)
-        End Select (PerformSetupMenuAction in MenuController)
-•	'SwinGame.FillRectangle(Color.White, btnLeft, btnTop, BUTTON_WIDTH, BUTTON_HEIGHT)  (DrawButtons in MenuController)
-•	'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP
-•	'SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 50) (DrawGameMenu in MenuController)
-•	'SwinGame.DrawText("Main Menu", Color.White, GameFont("ArialLarge"), 50, 50) (DrawMainMenu in MenuController)
-•	'SwinGame.FillRectangle(Color.LightBlue, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT) (DrawDeployment in DeploymentController)
-•	'Else
-•	'SwinGame.FillRectangle(Color.Gray, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT) (DrawDeployment in DeploymentController)
-•	'SwinGame.DrawRectangle(Color.Black, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT) (DrawDeployment in DeploymentController)
-•	'SwinGame.DrawText(sn.ToString(), Color.Black, GameFont("Courier"), SHIPS_LEFT + TEXT_OFFSET, SHIPS_TOP + i * SHIPS_HEIGHT) (DrawDeployment in DeploymentController)
-•	'SwinGame.FillRectangle(Color.LightBlue, PLAY_BUTTON_LEFT, PLAY_BUTTON_TOP, PLAY_BUTTON_WIDTH, PLAY_BUTTON_HEIGHT) (DrawDeployment in DeploymentController)
-•	'SwinGame.DrawText("PLAY", Color.Black, GameFont("Courier"), PLAY_BUTTON_LEFT + TEXT_OFFSET, PLAY_BUTTON_TOP) (DrawDeployment in DeploymentController)
-•	'RemoveHandler _human.PlayerGrid.Changed, AddressOf GridChanged (EndGame in GameController)
-•	'AddHandler _human.PlayerGrid.Changed, AddressOf GridChanged (StartGame in GameController)
-'SwinGame.FillRectangle(Color.Blue, left, top, width, height) (DrawCustomField in Utility Functions)
-•	'SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 50) (DrawSettings in MenuController)
-•	'SwinGame.DrawText("U/D", Color.Gray, GameFont("Menu"), UP_DOWN_BUTTON_LEFT, TOP_BUTTONS_TOP) (DrawDeployment in DeploymentController)
-•	'SwinGame.DrawText("L/R", Color.White, GameFont("Menu"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP) (DrawDeployment in DeploymentController)
+*	Select Case button
+*	            Case SETUP_MENU_EASY_BUTTON
+*	                SetDifficulty(AIOption.Hard)
+*	            Case SETUP_MENU_MEDIUM_BUTTON
+*	                SetDifficulty(AIOption.Hard)
+*	            Case SETUP_MENU_HARD_BUTTON
+*	                SetDifficulty(AIOption.Hard)
+*       End Select (PerformSetupMenuAction in MenuController)
+*	'SwinGame.FillRectangle(Color.White, btnLeft, btnTop, BUTTON_WIDTH, BUTTON_HEIGHT)  (DrawButtons in MenuController)
+*	'If small Then fillColor = _SMALL_SHIP Else fillColor = _LARGE_SHIP
+*	'SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 50) (DrawGameMenu in MenuController)
+*	'SwinGame.DrawText("Main Menu", Color.White, GameFont("ArialLarge"), 50, 50) (DrawMainMenu in MenuController)
+*	'SwinGame.FillRectangle(Color.LightBlue, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT) (DrawDeployment in DeploymentController)
+*	'Else
+*	'SwinGame.FillRectangle(Color.Gray, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT) (DrawDeployment in DeploymentController)
+*	'SwinGame.DrawRectangle(Color.Black, SHIPS_LEFT, SHIPS_TOP + i * SHIPS_HEIGHT, SHIPS_WIDTH, SHIPS_HEIGHT) (DrawDeployment in DeploymentController)
+*	'SwinGame.DrawText(sn.ToString(), Color.Black, GameFont("Courier"), SHIPS_LEFT + TEXT_OFFSET, SHIPS_TOP + i * SHIPS_HEIGHT) (DrawDeployment in DeploymentController)
+*	'SwinGame.FillRectangle(Color.LightBlue, PLAY_BUTTON_LEFT, PLAY_BUTTON_TOP, PLAY_BUTTON_WIDTH, PLAY_BUTTON_HEIGHT) (DrawDeployment in DeploymentController)
+*	'SwinGame.DrawText("PLAY", Color.Black, GameFont("Courier"), PLAY_BUTTON_LEFT + TEXT_OFFSET, PLAY_BUTTON_TOP) (DrawDeployment in DeploymentController)
+*	'RemoveHandler _human.PlayerGrid.Changed, AddressOf GridChanged (EndGame in GameController)
+*	'AddHandler _human.PlayerGrid.Changed, AddressOf GridChanged (StartGame in GameController)
+* 'SwinGame.FillRectangle(Color.Blue, left, top, width, height) (DrawCustomField in Utility Functions)
+*	'SwinGame.DrawText("Paused", Color.White, GameFont("ArialLarge"), 50, 50) (DrawSettings in MenuController)
+*	'SwinGame.DrawText("U/D", Color.Gray, GameFont("Menu"), UP_DOWN_BUTTON_LEFT, TOP_BUTTONS_TOP) (DrawDeployment in DeploymentController)
+*	'SwinGame.DrawText("L/R", Color.White, GameFont("Menu"), LEFT_RIGHT_BUTTON_LEFT, TOP_BUTTONS_TOP) (DrawDeployment in DeploymentController)
 
 #Bugs found in the program #
 ---
-•	On the deploying phase, the ship position is always 2 grid below the grid selected by the mouse.
-•	Once the last ship is selected in order to deploy during the deploying phase, the play button is failed to function.
-•	The player can only rotate the ship once which the default is align vertically.
-•	If the input for the player’s name in the high score section is more than four, the input field shows only the 2 characters.
+*	On the deploying phase, the ship position is always 2 grid below the grid selected by the mouse.
+*	Once the last ship is selected in order to deploy during the deploying phase, the play button is failed to function.
+*	The player can only rotate the ship once which the default is align vertically.
+*	If the input for the player’s name in the high score section is more than four, the input field shows only the 2 characters.
+
 
 # Possible extension ideas or new features #
 ---
