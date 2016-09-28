@@ -44,5 +44,26 @@ Game ends when one of the player was first lost all of his/her battleships that 
 # Assets #
 ---
 The game may include the following assets:
-* Sound effect when hitting battlship during gameplay
+* Sound effect when hitting battleship during gameplay
 * Background image for the game
+
+ # Code Standardization #
+
+* Naming Conventions
+- include an "f" in front of all fields
+
+* Layout Conventions
+- Write only one statement per line.
+- Write only one declaration per line.
+- Braces of methods should not be on the same line as the method itself.
+- Indent long continuous lines by one tab.
+
+* Commenting conventions
+- Place comments above or below code, but not on the same line.
+- Insert one space between the comment delimiter “//” and the comment text itself.
+- End comments with periods.
+
+# Possible extension ideas or new features #
+
+* Instead of just having text to display current status of the game, we could (if capable) implement a virtual announcer to update players of the current status of the game through speech.
+
