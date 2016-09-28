@@ -47,7 +47,8 @@ The game may include the following assets:
 * Sound effect when hitting battleship during gameplay
 * Background image for the game
 
- # Code Standardization #
+
+# Code Standardization #
 ---
 * Naming Conventions
 - include an "f" in front of all fields
@@ -62,6 +63,8 @@ The game may include the following assets:
 - Place comments above or below code, but not on the same line.
 - Insert one space between the comment delimiter “//” and the comment text itself.
 - End comments with periods.
+
+
 
 # Possible extension ideas or new features #
 ---
