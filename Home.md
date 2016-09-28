@@ -56,58 +56,55 @@ The game may include the following assets:
 *	High scores menu can be put more than three letters or numbers.
 *	Difficulty settings does not work properly.
 
-
-
-
 # List of Files #
 ---
-•	Bin – stores debugged game.
-•	Lib – stores the library required to run the game.
-•	Resources – stores important resources such as animations, fonts, images and sounds.
-o	Animations – stores animation files.
-o	Bundles – stores bundled data.
-o	Fonts – stores fonts
-o	Images – stores images.
-o	Panels – stores how resources is placed.
-o	Sounds – stores sound.
-o	Highscores.txt – stores highscore.
-o	Swingame.icns
-o	Swingame.ico – game icon.
-•	Src – stores program codes.
-o	Model
-	AIHardPlayer.vb – AI that knows ship location.
-	AIMediumPlayer.vb – AI that tries to destroy ship if found.
-	AIOption.vb – Controls AI difficulty.
-	AIPlayer.vb – Type of player that randomly deploy ships, generate coordinates & shoot at tiles
-	AttackResult.vb – Checks whether a shot has been made.
-	BattleShipsGame.vb – The main section of the game. Controls turns, players etc.
-	Direction.vb – Controls ship orientation
-	ISeaGrid.vb – Defines the grid for both players to see and attack.
-	Player.vb – Controls both player’s grids, ships etc.
-	ResultOfAttack.vb – Returns an attack’s result.
-	SeaGrid.vb – Controls where ships are deployed.
-	SeaGridAdapter.vb – Lets players change sea grid view.
-	Ship.vb – Ship class that holds all of its own details.
-	ShipName.vb – Holds the name of ships.
-	Tile.vb – Tile class that knows its own location on the grid.
-	TileView.vb – Value for a given tile.
-o	DeplomentController.vb – Controls play actions during deployment.
-o	DiscoveryController.vb – Handles battle phases.
-o	EndingGameController.vb – Manages end game interactions.
-o	GameController.vb – Manages input.
-o	GameLogic.vb – Starts the game.
-o	GameResource.vb – Loads resources required.
-o	GameState.vb – Controls actions and what players see.
-o	HighScoreController.vb – Collects highscores.
-o	MenuController.vb – Creates and draws the menus for players.
-o	UtilityFunctions.vb – Interations for mouse.
-•	Temp – stores temporary data.
-•	Build.exe – builds the program.
-•	Clean.exe – cleans up program files.
-•	Contributors.txt – the text file listing the contributors.
-•	Out.txt – outputs compilation success or failure.
-•	README.md – the document for users to read up on how to run the program.
-•	Run.exe – runs the program.
+*	Bin – stores debugged game.
+*	Lib – stores the library required to run the game.
+*	Resources – stores important resources such as animations, fonts, images and sounds.
+*	Animations – stores animation files.
+*	Bundles – stores bundled data.
+*	Fonts – stores fonts
+*	Images – stores images.
+*	Panels – stores how resources is placed.
+*	Sounds – stores sound.
+*	Highscores.txt – stores highscore.
+*	Swingame.icns
+*	Swingame.ico – game icon.
+*	Src – stores program codes.
+*	Model
+*	AIHardPlayer.vb – AI that knows ship location.
+*	AIMediumPlayer.vb – AI that tries to destroy ship if found.
+*	AIOption.vb – Controls AI difficulty.
+*	AIPlayer.vb – Type of player that randomly deploy ships, generate coordinates & shoot at tiles
+*	AttackResult.vb – Checks whether a shot has been made.
+*	BattleShipsGame.vb – The main section of the game. Controls turns, players etc.
+*	Direction.vb – Controls ship orientation
+*	ISeaGrid.vb – Defines the grid for both players to see and attack.
+*	Player.vb – Controls both player’s grids, ships etc.
+*	ResultOfAttack.vb – Returns an attack’s result.
+*	SeaGrid.vb – Controls where ships are deployed.
+*	SeaGridAdapter.vb – Lets players change sea grid view.
+*	Ship.vb – Ship class that holds all of its own details.
+*	ShipName.vb – Holds the name of ships.
+*	Tile.vb – Tile class that knows its own location on the grid.
+*	TileView.vb – Value for a given tile.
+*	DeplomentController.vb – Controls play actions during deployment.
+*	DiscoveryController.vb – Handles battle phases.
+*	EndingGameController.vb – Manages end game interactions.
+*	GameController.vb – Manages input.
+*	GameLogic.vb – Starts the game.
+*	GameResource.vb – Loads resources required.
+*	GameState.vb – Controls actions and what players see.
+*	HighScoreController.vb – Collects highscores.
+*	MenuController.vb – Creates and draws the menus for players.
+*	UtilityFunctions.vb – Interations for mouse.
+*	Temp – stores temporary data.
+*	Build.exe – builds the program.
+*	Clean.exe – cleans up program files.
+*	Contributors.txt – the text file listing the contributors.
+*	Out.txt – outputs compilation success or failure.
+*	README.md – the document for users to read up on how to run the program.
+*	Run.exe – runs the program.
 
 # Code Standardization #
 ---
