@@ -122,11 +122,6 @@ The game may include the following assets:
 - Insert one space between the comment delimiter “//” and the comment text itself.
 - End comments with periods.
 
-
-# Possible extension ideas or new features #
----
-* Instead of just having text to display current status of the game, we could (if capable) implement a virtual announcer to update players of the current status of the game through speech.
-
 # Files (code or resources) which is not being used or not needed #
 ---
 •	Select Case button
@@ -161,3 +156,9 @@ The game may include the following assets:
 •	Once the last ship is selected in order to deploy during the deploying phase, the play button is failed to function.
 •	The player can only rotate the ship once which the default is align vertically.
 •	If the input for the player’s name in the high score section is more than four, the input field shows only the 2 characters.
+
+# Possible extension ideas or new features #
+---
+* Instead of just having text to display current status of the game, we could (if capable) implement a virtual announcer to update players of the current status of the game through speech.
+*	Make menu more visible.
+*	Implement a back button.
