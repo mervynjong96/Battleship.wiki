@@ -48,7 +48,7 @@ The game may include the following assets:
 * Background image for the game
 
  # Code Standardization #
-
+---
 * Naming Conventions
 - include an "f" in front of all fields
 
@@ -64,6 +64,6 @@ The game may include the following assets:
 - End comments with periods.
 
 # Possible extension ideas or new features #
-
+---
 * Instead of just having text to display current status of the game, we could (if capable) implement a virtual announcer to update players of the current status of the game through speech.
 
