@@ -108,16 +108,16 @@ The game may include the following assets:
 
 # Code Standardization #
 ---
-1. Naming Conventions
+## Naming Conventions
 *  include an "f" in front of all fields
 
-2.  Layout Conventions
+## Layout Conventions
 *  Write only one statement per line.
 *  Write only one declaration per line.
 *  Braces of methods should not be on the same line as the method itself.
 *  Indent long continuous lines by one tab.
 
-3.  Commenting conventions
+##  Commenting conventions
 * Place comments above or below code, but not on the same line.
 * Insert one space between the comment delimiter “//” and the comment text itself.
 * End comments with periods.
