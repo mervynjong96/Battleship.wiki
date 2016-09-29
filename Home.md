@@ -158,6 +158,55 @@ The game may include the following assets:
 *	If the input for the player’s name in the high score section is more than four, the input field shows only the 2 characters.
 
 
+# Code Documentations #
+---
+The whole code of the following file listed below has been documented well:
+* HighScoreController
+* MenuController
+* AIHardPlayer
+* AIMediumPlayer
+* AIPlayer
+* AIOption
+* AttackResult
+* BattleShipsGame
+* SeaGrid
+* SeaGridAdapter
+* Tile
+* DiscoveryController
+* EndingGameController
+* DeploymentController
+* GameLogic
+* GameState
+* Direction
+* ISeaGrid
+* ResultOfAttack
+* ShipName
+* TileView
+* GameResources
+
+There are some code of method do not implement documentation in the following files:
+* GameController – PlayHitSequence, PlayMissSequence
+* UtilityFunctions – AddExplosion, AddSplash, AddAnimation, UpdateAnimations, DrawAnimations, DrawAnimationSequence
+* Player – Score, RandomizeDeployment
+* Ship – Row, Direction, Ship, IsDestroyed
+
+There are also some code statement have been commented out in the following file:
+* DeploymentController – DrawDeployment
+
+After converting the VB code to C# code, there is some comments added and applied on codes by the conversion tool itself on certain code while the remaining documentation and comments are remained unchanged that originated from VB code.
+
+The following code file are affected by the conversion tool on commenting the coding:
+* GameController – Commenting on Select Case statement
+* GameResources – Commenting on variable declaration in ‘foreach’ loops
+* HighScoreController – Commenting on variable declaration in looping and placed outside the loop
+* MenuController – Commenting on extracting array length and store it in a variable and set it as end condition for a looping
+* ISeaGrid – Commenting on unsupportable parameterized properties
+* SeaGrid – Commenting on unsupportable parameterized properties
+* SeaGridAdapter – Commenting on unsupportable parameterized properties
+* UtilityFunction – Commenting on Select Case statement, create initial value for a variable outside the loop
+
+After investigating the documentation and comment made by conversion tool, they could be reference on alternating the coding and remove once completed changing the code properly.
+
 # Possible extension ideas or new features #
 ---
 * Instead of just having text to display current status of the game, we could (if capable) implement a virtual announcer to update players of the current status of the game through speech.
