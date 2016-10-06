@@ -55,6 +55,7 @@ The game may include the following assets:
 *	Ships cannot be turned vertically.
 *	High scores menu can be put more than three letters or numbers.
 *	Difficulty settings does not work properly.
+*       Game crashes when one of the player's battleship is destroyed by AI, the game crashes
 
 # List of Files #
 ---
