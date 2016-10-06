@@ -55,7 +55,6 @@ The game may include the following assets:
 *	Ships cannot be turned vertically.
 *	High scores menu can be put more than three letters or numbers.
 *	Difficulty settings does not work properly.
-*       Game crashes when one of the player's battleship is destroyed by AI, the game crashes
 
 # List of Files #
 ---
@@ -157,6 +156,7 @@ The game may include the following assets:
 *	Once the last ship is selected in order to deploy during the deploying phase, the play button is failed to function.
 *	The player can only rotate the ship once which the default is align vertically.
 *	If the input for the player’s name in the high score section is more than four, the input field shows only the 2 characters.
+*       Game crashes when one of the player's battleship is destroyed by AI, the game crashes
 
 
 # Code Documentations #
