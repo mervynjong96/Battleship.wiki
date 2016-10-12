@@ -187,14 +187,15 @@ The whole code of the following file listed below has been documented well:
 
 There are some code of method do not implement documentation in the following files:
 * GameController – PlayHitSequence, PlayMissSequence
+* GameResources - LoadFonts, LoadImages, LoadSound, LoadMusic, ShowLoadingaScreen, PlaySwinGameIntro, ShowMessage, EndLoadingScreen, NewFont, NewImage, NewTransparentColorImage, NewTransparentColourImage, NewSound, NewMusic, FreeFonts, FreeImages, FreeSounds, FreeMusic, FreeResources
 * UtilityFunctions – AddExplosion, AddSplash, AddAnimation, UpdateAnimations, DrawAnimations, DrawAnimationSequence
-* Player – Score, RandomizeDeployment
-* Ship – Row, Direction, Ship, IsDestroyed
+* Player – Score, RandomizeDeployment,Player
+* Ship – Column, Direction, Ship, IsDestroyed, Hit
 
 There are also some code statement have been commented out in the following file:
 * DeploymentController – DrawDeployment
 
-After converting the VB code to C# code, there is some comments added and applied on codes by the conversion tool itself on certain code while the remaining documentation and comments are remained unchanged that originated from VB code.
+After converting the VB code to C# code, there is some comments added and applied on codes by the conversion tool itself on certain code while the remaining documentation and comments are remained unchanged that originated from VB code. In order to fix the missing code documentation, an understanding the functionality of the code is required.
 
 The following code file are affected by the conversion tool on commenting the coding:
 * GameController – Commenting on Select Case statement
