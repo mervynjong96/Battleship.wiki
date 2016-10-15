@@ -211,7 +211,6 @@ After investigating the documentation and comment made by conversion tool, they 
 
 # Possible extension ideas or new features #
 ---
-* We could add a feature where we would allow the player to be able to enter their own name and be able to show on   the high score page.
 * Instead of just having text to display current status of the game, we could (if capable) implement a virtual announcer to update players of the current status of the game through speech.
 *	Make menu more visible.
 *	Implement a back button.
